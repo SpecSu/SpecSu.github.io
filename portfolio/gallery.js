@@ -369,7 +369,7 @@ var k=[{id:"fish-party",title:"Fish Party",date:"2026",medium:"3D fishing game",
    <div class="contact-layout">
      <span class="contact-mark" aria-hidden="true"></span>
      <div class="contact-copy">
-       <p><span class="contact-label">Obsessed with Collective Creation</span>Player / Dreamer / Builder</p>
+       <p><span class="contact-label">Into Collective Creation</span>Player / Dreamer / Builder</p>
        <dl>
          <div><dt>Email</dt><dd><a href="mailto:spec@toshow.com">spec@toshow.com</a></dd></div>
          <div><dt>WeChat</dt><dd class="contact-handle">subeike</dd></div>
