@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 308" width="480" height="308" fill="none" stroke="#292622" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title desc">
+<title id="title">A shared clearing</title><desc id="desc">Three visitors choose separate spots around the spinning top. A gate and a group of sails are already standing.</desc>
+<defs>
+<g id="tent"><path d="M-13 0 0-17 13 0Q1 6-13 0" fill="#ffebc9"/><path d="M0-17 5 2-3 2Z" fill="#292622"/><path d="M0-17V-23l5 1.7L0-20" stroke-width="1.35" fill="#ef653c"/></g>
+<g id="visitor">
+<ellipse cx="5" cy="0" rx="13" ry="3.4" stroke="none" fill="#292622" opacity=".12"/>
+<path d="M-3-10-4 0h-2M3-10 4 0h2M-6-17l-6 6m17-5 6 3 4-4" stroke-width="2.5"/>
+<path d="M-4-21 4-21Q7-16 8-7Q0-5-8-7Z" fill="currentColor"/>
+<circle cy="-26" r="5.9" fill="#fff"/><path d="M-4-26h6" stroke-width="2"/>
+</g>
+<g id="point"><ellipse rx="24" ry="11" fill="#fff" stroke="#d15831" stroke-dasharray="3 4"/><path d="M-7 0H7M0-4v8" stroke="#d15831" stroke-width="2.1"/></g>
+</defs>
+<g stroke-width="1.1" stroke="#d5bda2">
+<ellipse cx="236" cy="169" rx="206" ry="112" stroke-dasharray="3 6"/>
+<ellipse cx="236" cy="169" rx="186" ry="99" fill="#fff8ed" stroke="#dbc9b2"/>
+<ellipse cx="236" cy="169" rx="158" ry="82"/>
+<ellipse cx="236" cy="169" rx="111" ry="58"/>
+<ellipse cx="236" cy="169" rx="68" ry="36"/>
+<path d="M50 169H422M236 70V268M105 99 367 239M105 239 367 99" stroke-dasharray="5 4"/></g>
+<g stroke-width="1.35"><use href="#tent" x="50.5" y="162.1"/><use href="#tent" x="59.1" y="138.4"/><use href="#tent" x="78.3" y="116.5"/><use href="#tent" x="106.8" y="97.8"/><use href="#tent" x="143.0" y="83.3"/><use href="#tent" x="184.7" y="73.8"/><use href="#tent" x="229.5" y="70.1"/><use href="#tent" x="274.7" y="72.2"/><use href="#tent" x="317.5" y="80.0"/><use href="#tent" x="355.6" y="93.2"/><use href="#tent" x="386.5" y="110.8"/><use href="#tent" x="408.5" y="131.9"/><use href="#tent" x="420.2" y="155.2"/></g>
+<g transform="translate(235,168)">
+<ellipse rx="39" ry="13" fill="#f5d499"/>
+<ellipse cy="-3" rx="39" ry="13" fill="#ffedcf"/>
+<path d="M-40-32 Q-36-15 0-3 Q36-15 40-32Z" fill="#eb9b58"/>
+<path d="M0-91C-2-60-7-49-38-37Q-45-31-34-26Q0-11 34-26Q45-31 38-37C7-49 2-60 0-91Z" fill="#ffdfac"/>
+<path d="M0-91Q-1-43-29-27M0-91Q2-47 20-27M0-62V-26M-37-27Q0-12 37-27" stroke-width="1.15"/>
+</g>
+<g transform="translate(122 186)">
+<ellipse cy="1" rx="35" ry="11" fill="#efdbbe" stroke="none"/>
+<path d="M-23-1H22L28 3H-17Z" fill="#25241e"/>
+<circle cy="-44" r="10.5" stroke="#32241d" stroke-width="3.5"/><circle cy="-44" r="10.5" stroke="#f6bd55" stroke-width="1.7"/>
+<path d="M-22 0Q-31-35-5-67Q-17-33-11 0ZM22 0Q31-35 5-67Q17-33 11 0Z" fill="#ed7045"/>
+</g>
+<g transform="translate(342 149)">
+<ellipse cy="3" rx="33" ry="10" stroke="none" fill="#f0dbbb"/>
+<path d="M-22 0 4-65 4 0Z" fill="#ffd48c"/><path d="M4-65 21-14 4 0Z" fill="#598880"/>
+<path d="M-25 3-13-38 4 0Z" fill="#fff"/><path d="M-9-5 24-45 17 6Z" fill="#ee754c"/><path d="M-8-5V5M24-45V4M4-65V-70"/>
+</g>
+<use href="#point" x="253" y="228"/>
+<g stroke="#665447" stroke-width="1.85" stroke-dasharray="2.4 5.7">
+<path d="M128 230Q155 222 143 193M363 194Q333 182 347 158M196 268Q226 268 232 249T247 233"/>
+</g>
+<use href="#visitor" x="115" y="233" color="#ef7040"/>
+<use href="#visitor" x="376" y="197" color="#ffbe4f"/>
+<use href="#visitor" x="187" y="269" color="#6faa9f"/>
+<g transform="translate(256 205)"><path d="M0 17C-3 12-13 2-13-5a13 13 0 0 1 26 0C13 2 3 12 0 17Z" fill="#ef7140"/><circle cy="-5" r="4.6" fill="#fff"/></g>
+<g stroke-width="1.25"><use href="#tent" x="333" y="258"/><use href="#tent" x="368" y="240"/><use href="#tent" x="396" y="218"/><use href="#tent" x="72" y="217"/><use href="#tent" x="142" y="256"/></g>
+</svg>
